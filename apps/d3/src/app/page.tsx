@@ -87,7 +87,7 @@ export default function TransportationDayPage() {
             <div className="max-w-5xl space-y-6">
 
               <p className="text-xl md:text-2xl font-medium leading-relaxed text-white/90 drop-shadow-md">
-                Thank you for partnering with the D3 - Target Zero Together initiative and the Florida Department of Transportation (FDOT) in support of Target Zero, a statewide initiative to reduce the number of transportation-related serious injuries and fatalities across Florida to ZERO.
+                Thank you for partnering with the Florida Department of Transportation (FDOT) District 3 in support of Target Zero, a statewide initiative to reduce the number of transportation-related serious injuries and fatalities across Florida to ZERO.
               </p>
               <p className="text-xl md:text-2xl font-medium leading-relaxed text-white/90 drop-shadow-md">
                 Every action we take moves us closer to safer roads for everyone. Sign the pledge to join the Target Zero mission. Together we can reach Target Zero!
