@@ -1,4 +1,4 @@
-import { Facebook, Instagram } from "lucide-react";
+import { Facebook, Instagram, Youtube } from "lucide-react";
 
 import { FadeIn } from "~/app/_components/fade-in";
 import Image from "next/image";
@@ -133,7 +133,7 @@ export default function TransportationDayPage() {
           </h3>
           <div className="mx-auto flex w-fit flex-col items-center gap-6 md:gap-8">
             <Link
-              href="https://www.instagram.com/my_fdot?igsh=ZXRzZDM3cTQyejJs"
+              href="https://www.instagram.com/myfdot_nwfl/"
               target="_blank"
               rel="noopener noreferrer"
               className="grid w-50 md:w-64 grid-cols-[3.5rem_1fr] items-center gap-4 text-[#2b2f3a] hover:text-[#d32f2f] transition-colors"
@@ -141,19 +141,30 @@ export default function TransportationDayPage() {
               <span className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-[10px] bg-linear-to-br from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] justify-self-center">
                 <Instagram className="h-7 w-7 md:h-8 md:w-8 text-white" />
               </span>
-              <span className="text-2xl md:text-4xl font-bold text-left">@my_fdot</span>
+              <span className="text-2xl md:text-4xl font-bold text-left">@myfdot_nwfl</span>
             </Link>
             <Link
-              href="https://twitter.com/MyFDOT"
+              href="https://x.com/MyFDOT_NWFL"
               target="_blank"
               rel="noopener noreferrer"
               className="grid w-50 md:w-64 grid-cols-[3.5rem_1fr] items-center gap-4 text-[#2b2f3a] hover:text-[#d32f2f] transition-colors"
             >
               <XIcon className="h-12 w-12 md:h-14 md:w-14 justify-self-center" />
-              <span className="text-2xl md:text-4xl font-bold text-left">@myfdot</span>
+              <span className="text-2xl md:text-4xl font-bold text-left">@MyFDOT_NWFL</span>
             </Link>
             <Link
-              href="https://facebook.com/MyFDOT"
+              href="https://www.youtube.com/@MyFDOTNWFL"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="grid w-50 md:w-64 grid-cols-[3.5rem_1fr] items-center gap-4 text-[#2b2f3a] hover:text-[#d32f2f] transition-colors"
+            >
+              <span className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-full bg-[#ff0000] justify-self-center">
+                <Youtube className="h-7 w-7 md:h-8 md:w-8 text-white" />
+              </span>
+              <span className="text-2xl md:text-4xl font-bold text-left">@MyFDOTNWFL</span>
+            </Link>
+            <Link
+              href="https://www.facebook.com/MyFDOTNWFL"
               target="_blank"
               rel="noopener noreferrer"
               className="grid w-50 md:w-64 grid-cols-[3.5rem_1fr] items-center gap-4 text-[#2b2f3a] hover:text-[#d32f2f] transition-colors"
@@ -161,7 +172,7 @@ export default function TransportationDayPage() {
               <span className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-full bg-[#1877f2] justify-self-center">
                 <Facebook className="h-7 w-7 md:h-8 md:w-8 text-white" />
               </span>
-              <span className="text-2xl md:text-4xl font-bold text-left">@myfdot</span>
+              <span className="text-2xl md:text-4xl font-bold text-left">@MyFDOTNWFL</span>
             </Link>
           </div>
 

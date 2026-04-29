@@ -1,4 +1,4 @@
-import { Facebook, Instagram } from "lucide-react";
+import { Facebook, Instagram, Youtube } from "lucide-react";
 
 import { FadeIn } from "~/app/_components/fade-in";
 import Image from "next/image";
@@ -131,21 +131,27 @@ export default function TransportationDayBoxedPage() {
                   Follow Us On Socials!
                 </h3>
                 <div className="flex flex-col justify-center items-center gap-8 md:gap-14">
-                  <Link href="https://instagram.com/myfdot" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+                  <Link href="https://www.instagram.com/myfdot_nwfl/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
                     <span className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-[10px] bg-linear-to-br from-[#f9ce34] via-[#ee2a7b] to-[#6228d7]">
                       <Instagram className="h-7 w-7 md:h-8 md:w-8 text-white" />
                     </span>
-                    <span className="text-2xl md:text-3xl font-bold">@my_fdot</span>
+                    <span className="text-2xl md:text-3xl font-bold">@myfdot_nwfl</span>
                   </Link>
-                  <Link href="https://twitter.com/MyFDOT" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+                  <Link href="https://x.com/MyFDOT_NWFL" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
                     <XIcon className="h-12 w-12 md:h-14 md:w-14" />
-                    <span className="text-2xl md:text-3xl font-bold">@myfdot</span>
+                    <span className="text-2xl md:text-3xl font-bold">@MyFDOT_NWFL</span>
                   </Link>
-                  <Link href="https://facebook.com/MyFDOT" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+                  <Link href="https://www.youtube.com/@MyFDOTNWFL" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+                    <span className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-full bg-[#ff0000]">
+                      <Youtube className="h-7 w-7 md:h-8 md:w-8 text-white" />
+                    </span>
+                    <span className="text-2xl md:text-3xl font-bold">@MyFDOTNWFL</span>
+                  </Link>
+                  <Link href="https://www.facebook.com/MyFDOTNWFL" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
                     <span className="flex h-12 w-12 md:h-14 md:w-14 items-center justify-center rounded-full bg-[#1877f2]">
                       <Facebook className="h-7 w-7 md:h-8 md:w-8 text-white" />
                     </span>
-                    <span className="text-2xl md:text-3xl font-bold">@myfdot</span>
+                    <span className="text-2xl md:text-3xl font-bold">@MyFDOTNWFL</span>
                   </Link>
                 </div>
 

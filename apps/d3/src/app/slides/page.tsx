@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckCircle2, ChevronDown, Circle, Facebook, Instagram, MapPin } from "lucide-react";
+import { CheckCircle2, ChevronDown, Circle, Facebook, Instagram, MapPin, Youtube } from "lucide-react";
 import { useMemo, useState } from "react";
 
 import { Button } from "~/components/ui/button";
@@ -377,21 +377,27 @@ export default function TransportationDaySlidesPage() {
               Follow Us On Socials!
             </h3>
             <div className="mt-5 flex flex-wrap justify-center items-center gap-4">
-              <Link href="https://instagram.com/myfdot" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+              <Link href="https://www.instagram.com/myfdot_nwfl/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
                 <span className="flex h-8 w-8 items-center justify-center rounded-[10px] bg-linear-to-br from-[#f9ce34] via-[#ee2a7b] to-[#6228d7]">
                   <Instagram className="h-5 w-5 text-white" />
                 </span>
-                <span className="text-xl font-black">@my_fdot</span>
+                <span className="text-xl font-black">@myfdot_nwfl</span>
               </Link>
-              <Link href="https://twitter.com/MyFDOT" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+              <Link href="https://x.com/MyFDOT_NWFL" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
                 <XIcon className="h-8 w-8" />
-                <span className="text-xl font-black">@myfdot</span>
+                <span className="text-xl font-black">@MyFDOT_NWFL</span>
               </Link>
-              <Link href="https://facebook.com/MyFDOT" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+              <Link href="https://www.youtube.com/@MyFDOTNWFL" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#ff0000]">
+                  <Youtube className="h-5 w-5 text-white" />
+                </span>
+                <span className="text-xl font-black">@MyFDOTNWFL</span>
+              </Link>
+              <Link href="https://www.facebook.com/MyFDOTNWFL" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[#1c3e6f] hover:text-[#d32f2f] transition-colors">
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#1877f2]">
                   <Facebook className="h-5 w-5 text-white" />
                 </span>
-                <span className="text-xl font-black">@myfdot</span>
+                <span className="text-xl font-black">@MyFDOTNWFL</span>
               </Link>
             </div>
 
