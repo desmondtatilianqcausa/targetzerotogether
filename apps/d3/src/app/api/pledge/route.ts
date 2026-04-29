@@ -1,17 +1,17 @@
 import { ApiClient, ClientError } from "@mondaydotcomorg/api";
-import { NextResponse } from "next/server";
-import { env } from "~/env";
 
-type PledgePayload = {
+import { NextResponse } from "next/server";
+
+interface PledgePayload {
   name?: string;
   zipCode?: string;
   location?: string;
   commitments?: string[];
   sourcePath?: string;
   participatedInFdotOutreachEvent?: boolean;
-};
+}
 
-type BoardColumnMap = {
+interface BoardColumnMap {
   zipCode?: string;
   submittedDate?: string;
   participatedInFdotOutreachEvent?: string;
@@ -20,11 +20,11 @@ type BoardColumnMap = {
   // location?: string;
   // commitments?: string;
   // sourcePath?: string;
-};
+}
 
-type BoardIntegrationConfig = {
+interface BoardIntegrationConfig {
   columns: BoardColumnMap;
-};
+}
 
 const DEFAULT_BOARD_CONFIG: BoardIntegrationConfig = {
   columns: {
@@ -74,8 +74,8 @@ export async function POST(request: Request) {
 
     const payload: PledgePayload = body;
 
-    const boardIdRaw = getString(env.MONDAY_BOARD).trim();
-    const token = getString(env.MONDAY_TOKEN).trim();
+    const boardIdRaw = getString(process.env.MONDAY_BOARD).trim();
+    const token = getString(process.env.MONDAY_TOKEN).trim();
 
     if (!boardIdRaw) {
       return NextResponse.json(

@@ -1,6 +1,5 @@
 import { ApiClient, ClientError } from "@mondaydotcomorg/api";
 import { NextResponse } from "next/server";
-import { env } from "~/env";
 
 type PledgePayload = {
   name?: string;
@@ -74,8 +73,8 @@ export async function POST(request: Request) {
 
     const payload: PledgePayload = body;
 
-    const boardIdRaw = getString(env.MONDAY_BOARD).trim();
-    const token = getString(env.MONDAY_TOKEN).trim();
+    const boardIdRaw = getString(process.env.MONDAY_BOARD).trim();
+    const token = getString(process.env.MONDAY_TOKEN).trim();
 
     if (!boardIdRaw) {
       return NextResponse.json(
