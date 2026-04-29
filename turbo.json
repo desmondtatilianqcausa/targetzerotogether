@@ -47,6 +47,8 @@
   },
   "globalEnv": [
     "POSTGRES_URL",
+    "MONDAY_TOKEN",
+    "MONDAY_BOARD",
     "AUTH_DISCORD_ID",
     "AUTH_DISCORD_SECRET",
     "AUTH_REDIRECT_PROXY_URL",
